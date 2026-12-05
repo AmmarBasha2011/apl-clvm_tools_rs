@@ -1,0 +1,20 @@
+{
+  "name": "clvm_tools_rs",
+  "package": "clvm_tools_rs",
+  "version": "1.0.0",
+  "title": "مكتبة clvm_tools_rs — مكتبة clvm_tools_rs للغة APL للغة APL",
+  "description": "مكتبة clvm_tools_rs للغة APL. كلمات عربية للغة APL تلف حزمة clvm_tools_rs.",
+  "entry": "clvm_tools_rs_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clvm_tools_rs"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clvm_tools_rs"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clvm_tools_rs"
+}
